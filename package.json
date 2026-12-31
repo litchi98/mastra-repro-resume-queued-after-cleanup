@@ -1,0 +1,11 @@
+{
+  "name": "mastra-repro-resume-queued-after-cleanup",
+  "private": true,
+  "type": "module",
+  "scripts": { "repro": "node repro.mjs" },
+  "dependencies": {
+    "@mastra/core": "1.91.0",
+    "@mastra/memory": "1.45.0",
+    "zod": "4.1.13"
+  }
+}
